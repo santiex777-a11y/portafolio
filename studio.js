@@ -272,28 +272,37 @@ function cue(index, pointer = false) {
 select('#prev').addEventListener('click', event => cue(active - 1, event.detail > 0));
 select('#next').addEventListener('click', event => cue(active + 1, event.detail > 0));
 
-const safe = select('.safe', modal);
-const zoneButtons = selectAll('.zones button', modal);
-const insets = [
-  ['12%', '17%', '25%'],
-  ['14%', '16%', '28%'],
-  ['10%', '18%', '22%']
-];
-
-function setZone(index) {
-  safe.hidden = index < 0;
-  zoneButtons.forEach((button, position) => button.setAttribute('aria-pressed', position === index));
-  if (safe.hidden) return;
-  ['--top', '--right', '--bottom'].forEach((property, position) => {
-    safe.style.setProperty(property, insets[index][position]);
-  });
+let inline = null;
+function stopInline() {
+  if (!inline) return;
+  inline.video.pause();
+  inline.video.remove();
+  inline.button.classList.remove('playing');
+  inline.button.setAttribute('aria-label', inline.label);
+  inline = null;
 }
 
-zoneButtons.forEach((button, index) => {
-  button.addEventListener('click', () => setZone(button.getAttribute('aria-pressed') === 'true' ? -1 : index));
-});
+function playInline(button, project) {
+  if (inline?.button === button) return stopInline();
+  stopInline();
+  stopPreview();
+  const video = document.createElement('video');
+  video.className = 'inline-video';
+  video.src = media(project.video);
+  video.poster = media(project.poster);
+  video.controls = true;
+  video.playsInline = true;
+  video.loop = true;
+  video.addEventListener('click', event => event.stopPropagation());
+  button.append(video);
+  button.classList.add('playing');
+  inline = { button, video, label: button.getAttribute('aria-label') };
+  button.setAttribute('aria-label', 'Cerrar ' + project.name);
+  video.play().catch(() => {});
+}
 
 function openVideo(project, trigger) {
+  stopInline();
   clearIntro();
   cut?.cancel();
   returnFocus = trigger;
@@ -318,7 +327,6 @@ modal.addEventListener('close', () => {
   film.pause();
   film.removeAttribute('src');
   film.load();
-  setZone(-1);
   returnFocus?.focus({ preventScroll: true });
   returnFocus = null;
   syncHero();
@@ -354,7 +362,7 @@ projects.forEach((project, index) => {
     '<span class="play" aria-hidden="true">▶</span></button></div>';
 
   const button = select('.clip', card);
-  button.addEventListener('click', () => openVideo(project, button));
+  button.addEventListener('click', () => playInline(button, project));
   button.addEventListener('pointerenter', event => {
     if (event.pointerType === 'mouse' && canHover.matches && motionAllowed()) {
       previewTimer = setTimeout(() => startPreview(button, project), 180);

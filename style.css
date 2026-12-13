@@ -485,3 +485,36 @@ body.paused :active { transform: none; }
   }
   button:active, .cta:active, .screen:active .watch, .clip:active .play { transform: none !important; }
 }
+
+/* Capítulos: estilo CV (negro, rojo, marco rojo) */
+.chapter { --chapter-accent: var(--red); --chapter-muted: #cbbfb9; --chapter-line: #3a3234; --chapter-focus: #ffdb84; }
+.case, #burbudibu, #borrego, #puntoplast {
+  --chapter-bg: #100e0f; --chapter-ink: var(--paper); --chapter-muted: #cbbfb9;
+  --chapter-accent: var(--red); --chapter-line: #3a3234; --chapter-focus: #ffdb84;
+  grid-template-columns: minmax(0, 1fr) minmax(0, min(38%, 25rem));
+  grid-template-areas: "copy media";
+}
+#burbudibu { grid-template-areas: "copy media" "detail detail"; }
+#burbudibu, #borrego { grid-template-columns: minmax(0, 1fr) minmax(0, min(38%, 25rem)); }
+.case-copy { padding-block: clamp(32px, 6vw, 96px); }
+.chapter-number { font-size: clamp(5rem, 15vw, 14rem); }
+.case h3 { font-size: clamp(2.6rem, 8.6vw, 8.6rem); line-height: .9; }
+.case-copy > p { font-size: clamp(1rem, 1.5vw, 1.35rem); max-width: 30ch; color: var(--paper); }
+.case .metric {
+  width: auto; min-width: min(100%, 22rem); margin-top: 6px; padding: 4px 0 4px 18px;
+  border-top: 0; border-left: 4px solid var(--red);
+}
+.case .metric strong { font-size: clamp(3rem, 7.5vw, 7rem); color: var(--paper); }
+.case-media { padding: clamp(14px, 2.4vw, 32px); background: #100e0f; display: grid; place-items: center; }
+.clip { height: auto; width: 100%; border: 3px solid var(--red); outline-offset: 6px; }
+.clip::after { content: ""; position: absolute; right: -2px; bottom: -2px; width: 12px; height: 12px; background: var(--red); z-index: 2; }
+.inline-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #000; z-index: 3; pointer-events: auto !important; }
+.clip.playing .play, .clip.playing::after { display: none; }
+.clip.playing img { visibility: hidden; }
+@media (max-width: 690px) {
+  .case, #burbudibu, #borrego, #puntoplast { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "media"; }
+  #burbudibu { grid-template-areas: "copy" "media" "detail"; }
+  .case-media { padding: 14px var(--gutter) 24px; }
+  .clip { width: min(100%, 360px); }
+}
+.clip.playing .inline-video { visibility: visible; }
