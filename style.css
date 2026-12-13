@@ -102,20 +102,21 @@ h3 { font-size: clamp(1.15rem, 2.2vw, 2.15rem); }
 .face {
   position: absolute;
   z-index: -1;
-  inset: auto 0 0 auto;
-  width: 54%;
-  height: 100%;
+  inset: clamp(24px, 4vw, 56px) var(--gutter) clamp(24px, 4vw, 56px) auto;
+  width: 33%;
+  height: auto;
   object-fit: cover;
-  object-position: 50% 30%;
-  filter: grayscale(1) contrast(1.13);
-  mix-blend-mode: multiply;
-  mask-image: linear-gradient(90deg, transparent 23%, #000 64%);
+  object-position: 50% 32%;
+  filter: grayscale(1) contrast(1.08);
+  border: 3px solid var(--ink);
 }
-.pitch-copy { position: relative; }
+.pitch .mark { display: flex; margin-bottom: clamp(28px, 6vw, 80px); color: var(--ink); }
+.pitch .mark svg { color: var(--ink); }
+.pitch-copy { position: relative; max-width: 62%; }
 .intro { width: fit-content; background: var(--red); }
 .pitch h1 {
-  font-size: clamp(4rem, 10.1vw, 10rem);
-  line-height: .82;
+  font-size: clamp(3.4rem, 7.3vw, 7.6rem);
+  line-height: .84;
   text-transform: uppercase;
   margin-inline-start: -.045em;
 }
@@ -348,9 +349,7 @@ h3 { font-size: clamp(1.15rem, 2.2vw, 2.15rem); }
 .tool-list { display: grid; gap: 5px; }
 .tool-list li { display: flex; align-items: center; gap: 6px; font-size: .73rem; font-weight: 650; }
 .tool-list img { width: 23px; height: 23px; object-fit: contain; background: var(--paper); border-radius: 3px; }
-.capacity { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 18px; border-top: 1px solid var(--line); }
-.capacity p { display: flex; align-items: center; gap: clamp(6px, 2vw, 23px); padding-top: 13px; font-size: clamp(.75rem, 1.4vw, 1rem); font-weight: 750; }
-.capacity strong { color: var(--red); font-size: clamp(2.55rem, 6vw, 5.8rem); font-weight: 900; line-height: .95; letter-spacing: -.04em; }
+.capacity { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: clamp(1.1rem, 2.4vw, 2rem); font-weight: 850; line-height: 1.15; max-width: 28ch; }
 
 .footer h2 { font-size: clamp(2.2rem, 7.7vw, 6rem); text-wrap: balance; }
 .footer-links { align-items: center; justify-content: start; margin-top: 20px; }
@@ -413,9 +412,10 @@ body.paused :active { transform: none; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); }
   .pitch { min-height: 0; padding-block: clamp(25px, 6.5vw, 42px) 22px; }
   .pitch h1 { font-size: clamp(3.4rem, 13vw, 5.75rem); }
-  .face { width: 56%; object-position: 54% 30%; }
+  .face { width: 34%; object-position: 54% 30%; inset: auto var(--gutter) 22px auto; height: 38%; }
+  .pitch-copy { max-width: none; }
   .tag { margin-top: 8px; }
-  .intro { max-width: 25ch; margin: 9px 0 10px; }
+  .intro { max-width: 19ch; margin: 9px 0 10px; }
   .pitch .cta { min-height: 44px; }
   .deck { padding-block: 8px; gap: 5px; }
   .screen, .deck-info, .deck-label { width: min(74vw, 245px, 34dvh); }
