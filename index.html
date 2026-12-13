@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e0f">
+  <meta name="description" content="Portafolio de Armando Herrera. Anuncios de producto con IA y rodaje real para e-commerce.">
+  <title>Armando Herrera · Anuncios para e-commerce</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="studio.js"></script>
+</head>
+<body id="inicio">
+  <a class="skip" href="#trabajo">Saltar a proyectos</a>
+  <header class="site-header">
+    <a class="mark" href="#inicio" aria-label="Armando Herrera, inicio">
+      <svg viewBox="0 0 64 36" width="44" aria-hidden="true"><path fill="currentColor" d="M0 34 17 2h12l7 32H25l-1-6H14l-3 6zm17-14h6l-2-9zM31 2h10l2 11h8L49 2h10l5 32H54l-2-12h-8l2 12H37z" fill-rule="evenodd"/></svg>
+      <span>Armando<br>Herrera</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#trabajo">Proyectos</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#perfil">Sobre mí</a>
+    </nav>
+    <div class="header-actions">
+      <a href="CV-Armando-Herrera.pdf" download>CV ↓</a>
+      <a class="contact-link" href="#contacto">Contacto ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Portada y anuncios destacados">
+      <div class="hero-grid">
+        <div class="pitch">
+          <img class="face" src="img/retrato-portada.webp" alt="Armando Herrera" fetchpriority="high">
+          <div class="pitch-copy">
+            <h1>Videos<br>con IA<span>.</span></h1>
+            <p class="tag">Para e-commerce</p>
+            <p class="intro">Creo anuncios de producto con IA y rodaje real.</p>
+            <a class="cta cta-dark" href="#trabajo">Ver proyectos <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="deck">
+          <div class="deck-label">
+            <span class="record-dot" aria-hidden="true"></span>
+            <span id="monitor-status" aria-hidden="true">STBY</span>
+            <span id="monitor-time" aria-hidden="true">00:00.00</span>
+          </div>
+          <button class="screen" type="button" aria-label="Reproducir Aurelle Brush">
+            <span class="screen-media">
+              <video muted playsinline loop preload="none" poster="img/cepillo.jpg" aria-hidden="true"></video>
+            </span>
+            <span class="watch"><span aria-hidden="true">▶</span> Ver anuncio</span>
+          </button>
+          <div class="deck-info">
+            <div class="deck-title" aria-live="polite">
+              <strong id="brand">Aurelle Brush</strong>
+              <small id="data">UGC con IA</small>
+            </div>
+            <div class="arrows">
+              <button id="prev" type="button" aria-label="Anuncio anterior">←</button>
+              <button id="next" type="button" aria-label="Anuncio siguiente">→</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="transport">
+        <button id="motion" type="button" aria-label="Pausar movimiento" title="Pausar movimiento"><span aria-hidden="true">Ⅱ</span></button>
+        <div class="tracks" role="group" aria-label="Seleccionar anuncio"></div>
+      </div>
+    </section>
+
+    <section class="block projects" id="trabajo" aria-labelledby="projects-title">
+      <div class="heading">
+        <div class="reveal-mask" data-reveal><h2 id="projects-title" class="reveal-title">Anuncios<span>.</span></h2></div>
+        <div class="filters" role="group" aria-label="Filtrar anuncios">
+          <button type="button" data-filter="all" aria-pressed="true">Todo</button>
+          <button type="button" data-filter="ai" aria-pressed="false">Con IA</button>
+          <button type="button" data-filter="live" aria-pressed="false">Rodaje</button>
+        </div>
+      </div>
+      <div id="gallery"></div>
+    </section>
+
+    <section class="block store" id="tienda" aria-labelledby="store-title">
+      <div class="store-copy">
+        <p class="label">Diseño web · Whop</p>
+        <h4 id="store-title">La tienda de BurbuDibu</h4>
+        <p>Diseñé la tienda para comparar los kits después de ver el anuncio.</p>
+        <a class="cta cta-dark" href="https://burbudibu.store/" target="_blank" rel="noopener">Ver tienda ↗</a>
+      </div>
+      <div class="shop">
+        <img src="img/store1440.jpg" width="2016" height="1400" alt="Tienda BurbuDibu en escritorio" loading="lazy">
+        <img src="img/store412.jpg" width="577" height="1246" alt="Tienda BurbuDibu en móvil" loading="lazy">
+      </div>
+    </section>
+
+    <section class="block process chapter" id="proceso" aria-labelledby="process-title">
+      <div class="bench">
+        <div class="bench-copy" data-reveal>
+          <p class="chapter-number" aria-hidden="true">05</p>
+          <p class="label">Producto con IA</p>
+          <div class="reveal-mask"><h2 id="process-title" class="reveal-title">TibiFrio<span>.</span></h2></div>
+          <p>De un regalo envuelto a una demostración del portavasos.</p>
+          <p class="note" id="compare-note" aria-live="polite">Preparé el regalo, el lazo y las manos en primer plano.</p>
+          <button id="full" class="cta cta-red" type="button">Ver video completo <span aria-hidden="true">▶</span></button>
+        </div>
+
+        <div class="edit">
+          <div class="compare-frames">
+            <figure>
+              <figcaption>Imagen base</figcaption>
+              <img src="img/tibifrio-base.webp" alt="Regalo de TibiFrio con lazo tricolor sobre una mesa" loading="lazy">
+            </figure>
+            <figure>
+              <figcaption>Video final</figcaption>
+              <video playsinline muted preload="none" data-src="img/portavasos.mp4" poster="img/portavasos.webp" aria-label="Fotograma del anuncio de TibiFrio"></video>
+            </figure>
+          </div>
+          <label class="scrub-label" for="seek">Recorrer el video <span id="stamp" aria-hidden="true">00:00.00</span></label>
+          <input id="seek" type="range" min="0" max="15" step=".01" value="0" aria-describedby="compare-note">
+          <div class="steps" role="group" aria-label="Saltar a un plano">
+            <button type="button" data-time="0" aria-pressed="true">Imagen base</button>
+            <button type="button" data-time="3.8" aria-pressed="false">Gancho</button>
+            <button type="button" data-time="10.4" aria-pressed="false">Demostración</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block workflow" id="perfil" aria-labelledby="flow-title">
+      <div class="flow-heading" data-reveal>
+        <div class="reveal-mask"><h2 id="flow-title" class="reveal-title">Mi flujo<span>.</span></h2></div>
+        <a class="text-link" href="CV-Armando-Herrera.pdf" download>Descargar mi CV ↓</a>
+      </div>
+      <ol class="flow-list">
+        <li>
+          <h3>Investigación</h3>
+          <p>Busco referencias y pruebo ganchos.</p>
+          <ul class="tool-list">
+            <li><img src="icons/claude.png" alt="" loading="lazy">Claude Duet</li>
+            <li><img src="icons/chatgpt.png" alt="" loading="lazy">Dot de ChatGPT</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Imagen base</h3>
+          <p>Fijo el encuadre y la apariencia del producto.</p>
+          <ul class="tool-list">
+            <li><img src="icons/chatgpt.png" alt="" loading="lazy">ChatGPT Images</li>
+            <li><img src="icons/nano.png" alt="" loading="lazy">Nano Banana 3</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Video</h3>
+          <p>Genero tomas y elijo las que mejor muestran el uso.</p>
+          <ul class="tool-list">
+            <li><img src="icons/seed.png" alt="" loading="lazy">Seedance</li>
+            <li><img src="icons/wan.png" alt="" loading="lazy">Wan 3.0</li>
+            <li><img src="icons/happy.png" alt="" loading="lazy">HappyWan</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Revisión de errores</h3>
+          <p>Reviso manos, fondos, continuidad y fidelidad del producto.</p>
+        </li>
+        <li>
+          <h3>Edición</h3>
+          <p>Ajusto cortes, audio y subtítulos antes de exportar.</p>
+          <ul class="tool-list">
+            <li><img src="icons/premiere.png" alt="" loading="lazy">Premiere Pro</li>
+            <li><img src="icons/capcut.png" alt="" loading="lazy">CapCut</li>
+          </ul>
+        </li>
+      </ol>
+      <div class="capacity" aria-label="Capacidad de producción">
+        <p><strong>6</strong><span>videos con IA<br>por tanda</span></p>
+        <p><strong>10</strong><span>videos grabados<br>al mes como máximo</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="block footer" id="contacto">
+    <div class="reveal-mask" data-reveal><h2 class="reveal-title">Hablemos de<br>tu producto.</h2></div>
+    <div class="footer-links">
+      <a class="cta cta-dark" href="https://wa.me/593995708504" target="_blank" rel="noopener">Escríbeme por WhatsApp ↗</a>
+      <a class="text-link" href="mailto:santiago.herrera19@outlook.com">santiago.herrera19@outlook.com</a>
+      <a class="back-top" href="#inicio">Inicio ↑</a>
+    </div>
+  </footer>
+
+  <dialog aria-labelledby="movie">
+    <div class="player">
+      <div class="bar">
+        <strong id="movie">Anuncio</strong>
+        <button id="close" type="button" aria-label="Cerrar video" autofocus>×</button>
+      </div>
+      <div class="film">
+        <video controls playsinline preload="none"></video>
+        <div class="safe" hidden aria-hidden="true"></div>
+      </div>
+      <div class="zones" role="group" aria-label="Guías aproximadas de zona segura">
+        <span>Zona segura</span>
+        <button type="button" aria-pressed="false">TikTok</button>
+        <button type="button" aria-pressed="false">Reels</button>
+        <button type="button" aria-pressed="false">Shorts</button>
+      </div>
+      <a id="original" class="text-link" target="_blank" rel="noopener">Ver publicación ↗</a>
+    </div>
+  </dialog>
+</body>
+</html>
