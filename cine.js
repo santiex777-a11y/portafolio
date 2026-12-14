@@ -63,7 +63,10 @@ projects.push({name:'Armando Herrera · Reel',video:'reel.mp4',poster:'cepillo.j
 {name:'PuntoPlast · Comercial',video:'catalogo.mp4',poster:'catalogo.jpg',url:'https://www.tiktok.com/@puntoplast.uio/video/7684001490121395464'},
 {name:'TibiFrio',type:'Producto con IA',filter:'ai',preview:'zocalo.mp4',copy:'Abrí con un regalo frente al Zócalo. En el auto mostré los dos usos del portavasos térmico con café caliente y frío.',video:'zocalo.mp4',poster:'portavasos.webp',url:'https://www.instagram.com/reel/Dg3PlKYo1wa/'})
 projects.push({name:'Calmito',type:'Storytelling con IA',filter:'ai',copy:'Con IA animé a un osito que se esconde detrás de su manta. La reacción del bebé cierra la escena.',views:'21,5',comments:8,network:'Instagram',url:'https://www.instagram.com/reel/DfJIl2fOpkk/',poster:'osito.webp',preview:'osito.mp4',video:'osito.mp4'})
-const showcase=[0,1,7,6,2,3]
+projects.push({name:'Aurelle · Talking Object',type:'Talking Object con IA',filter:'ai',copy:'El cepillo habla: detecta el frizz antes de la foto, se presenta y muestra el resultado. Versión conceptual del mismo producto.',poster:'aurelle-voz.jpg',preview:'aurelle-voz.mp4',video:'aurelle-voz.mp4'},
+{name:'TibiFrio · Animación 3D',type:'Animación 3D',filter:'ai',copy:'Expliqué con un corte 3D por qué el café se enfría y la lata se calienta, y cómo el portavasos invierte ese flujo.',poster:'tibi-3d.jpg',preview:'tibi-3d.mp4',video:'tibi-3d.mp4'})
+projects.push({name:'¿Por qué se esponja el pelo?',type:'Estilo Zack D. Films',filter:'ai',copy:'Explicador 3D con rayos X: la humedad abre las escamas del pelo y el calor las cierra. Veo 3.1 y Nano Banana, montado con ffmpeg.',poster:'zackd-pelo.jpg',preview:'zackd-pelo.mp4',video:'zackd-pelo.mp4'})
+const showcase=[0,8,10,1,7,6,9,2,3]
 const $=select,all=selectAll,hero=$('.preview video'),cin=$('#cinema'),film=$('.film video'),zoom=$('#zoom'),cut=$('#cut'),reduce=matchMedia('(prefers-reduced-motion:reduce)')
 let playing=null,index=0,paused=reduce.matches,visible=true,hover=null
 const time=t=>'00:'+String(Math.floor(t)).padStart(2,'0')+'.'+String(Math.floor(t%1*100)).padStart(2,'0')
@@ -88,7 +91,7 @@ function choose(n){
  if(!paused&&!reduce.matches)hero.animate([{clipPath:'inset(0 0 0 100%)'},{clipPath:'inset(0)'}],{duration:280,easing:'ease-out'})
  }
  $('#brand').textContent=item.name;$('#kind').textContent=item.type
- $('#metric').textContent=item.views?item.views+' mil vistas':'Portavasos térmico'
+ $('#metric').textContent=item.views?item.views+' mil vistas':item.type
  $('.preview').setAttribute('aria-label','Reproducir '+item.name)
  all('#tracks button').forEach((el,i)=>el.setAttribute('aria-pressed',index===i))
  sync()
@@ -126,7 +129,7 @@ showcase.forEach((id,i)=>{
  const t=document.createElement('button');t.dataset.n='0'+(i+1);t.innerHTML='<img alt="" src="img/'+x.poster+'">'+x.name;t.setAttribute('aria-label',x.name);t.onclick=()=>choose(i);$('#tracks').append(t)
  const a=document.createElement('article');a.className='case'
  a.innerHTML='<button class="poster" aria-label="Ver '+x.name+'"><img loading="lazy" alt="" src="img/'+x.poster+'"><span>▶</span></button><h3>'+x.name+'</h3><p>'+x.copy+'</p><a href="'+x.url+'" target="_blank" rel="noopener"><b>'+x.views+' mil vistas <span>↗</span></b>'+x.comments+' comentarios · '+x.network+'</a>'
- if(!x.views)$('a',a).innerHTML='<b>Ver reel ↗</b>Instagram'
+ if(!x.views){if(x.url)$('a',a).innerHTML='<b>Ver reel ↗</b>Instagram';else $('a',a).outerHTML='<span class="concept"><b>Pieza conceptual</b>'+x.type+'</span>'}
  const b=$('button',a);b.onclick=()=>inline(b,x)
  b.onpointerenter=e=>{
   if(e.pointerType!=='mouse'||paused||reduce.matches||cin.open)return
