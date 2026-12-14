@@ -1,188 +1,62 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100e0f">
-  <meta name="description" content="Portafolio de Armando Herrera. Anuncios de producto con IA y rodaje real para e-commerce.">
-  <title>Armando Herrera · Anuncios para e-commerce</title>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="studio.js"></script>
-</head>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d0d"><title>Armando Herrera · Anuncios con IA para e-commerce</title>
+<meta name="description" content="Anuncios con IA, rodajes y tiendas de Armando Herrera. Mira las piezas publicadas y compara los planos de producto con el video final.">
+<link rel="stylesheet" href="cine.css"><script defer src="cine.js"></script></head>
 <body id="inicio">
-  <a class="skip" href="#trabajo">Saltar a proyectos</a>
-  <main>
-    <section class="hero" aria-label="Portada y anuncios destacados">
-      <div class="hero-grid">
-        <div class="pitch">
-          <img class="face" src="img/retrato-portada.webp" alt="Armando Herrera" fetchpriority="high">
-          <div class="pitch-copy">
-            <a class="mark" href="#inicio" aria-label="Armando Herrera"><svg viewBox="0 0 64 36" width="44" aria-hidden="true"><path fill="currentColor" d="M0 34 17 2h12l7 32H25l-1-6H14l-3 6zm17-14h6l-2-9zM31 2h10l2 11h8L49 2h10l5 32H54l-2-12h-8l2 12H37z" fill-rule="evenodd"/></svg><span>Armando<br>Herrera</span></a>
-          <h1>Videos<br>con IA<span>.</span></h1>
-            <p class="tag">Para e-commerce</p>
-            <p class="intro">Creo anuncios de producto con IA y rodaje real.</p>
-            <a class="cta cta-dark" href="#trabajo">Ver proyectos <span aria-hidden="true">↓</span></a>
-          </div>
-        </div>
+<a class="skip" href="#proyectos">Ir a proyectos</a>
+<header><a class="mark" href="#inicio" aria-label="Armando Herrera"><svg viewBox="0 0 64 36" width="52" aria-hidden="true"><path fill="currentColor" d="M0 34 17 2h12l7 32H25l-1-6H14l-3 6zm17-14h6l-2-9zM31 2h10l2 11h8L49 2h10l5 32H54l-2-12h-8l2 12H37z" fill-rule="evenodd"/></svg><span>Armando<br>Herrera</span></a></header>
+<section class="cover">
+<div class="art"><div class="light"></div><img src="img/retrato-portada.webp" alt="Armando Herrera" fetchpriority="high"><div class="rays"></div></div>
+<div class="headroom"></div>
+<div class="stage">
+<div class="pitch">
+<h1><span>Anuncios</span><span>con <em>IA<svg viewBox="0 0 180 37" aria-hidden="true"><path d="M3 29Q64 0 171 6Q87 10 18 36" fill="none" stroke="currentColor" stroke-width="5"/></svg></em></span></h1>
+<p>Creo anuncios para e-commerce con IA y rodaje real. También diseño tiendas online.</p>
+<div class="actions"><button class="button" data-play="4"><span>▶</span> Ver reel <b>00:16</b></button><a class="under" href="#proyectos">Proyectos ↓</a></div></div>
+<div class="monitor">
+<div class="monitorTop"><small><i></i><span id="kind">UGC con IA</span></small><small id="time">00:00.00</small></div>
+<button class="preview" aria-label="Reproducir Aurelle Brush"><video muted playsinline loop preload="metadata" poster="img/cepillo.jpg" src="img/aurelle.mp4"></video><span>▶ &nbsp; Ver anuncio</span></button>
+<div class="monitorBottom"><div aria-live="polite"><strong id="brand">Aurelle Brush</strong><small id="metric">65,2 mil vistas</small></div><button id="prev" aria-label="Video anterior">←</button><button id="next" aria-label="Video siguiente">→</button></div>
+</div></div>
+<div class="rail"><button id="motion" aria-label="Pausar movimiento">Ⅱ</button><div id="tracks"></div><a href="#proyectos" aria-label="Bajar a proyectos">↓</a></div>
+</section>
+<main>
+<section class="pad" id="proyectos">
+<div class="head"><h2>En pantalla</h2><div class="filters" role="group" aria-label="Tipo de producción"><button aria-pressed="true">Todo</button><button aria-pressed="false">Con IA</button><button aria-pressed="false">Rodaje</button></div></div>
+<div id="work"></div>
+<div class="more">
+<article><button data-play="5" aria-label="Reproducir comercial de PuntoPlast"><img loading="lazy" src="img/catalogo.jpg" alt=""><span>▶</span></button><div><h3>PuntoPlast</h3><p>Grabé el surtido de la distribuidora en 14 segundos, del almacén al contacto por WhatsApp.</p><a class="under" target="_blank" rel="noopener" href="https://www.tiktok.com/@puntoplast.uio/video/7684001490121395464">20,2 mil vistas en TikTok ↗</a></div></article>
+<article><button data-image="michelada.jpg" aria-label="Ampliar fotografía de La Casa de la Michelada"><img loading="lazy" src="img/michelada.jpg" alt="Bebida sobre la avenida Portugal de Quito"><span>⤢</span></button><div><h3>La Casa de la Michelada</h3><p>Combiné fotografía y diseño para mostrar cómo llegar al local.</p><a class="under" target="_blank" rel="noopener" href="https://www.instagram.com/p/DTimWvGjjxV/">283 me gusta · 32 comentarios ↗</a></div></article>
+</div></section>
+<section id="tienda" class="pad">
+<div class="story"><div><h2>Del anuncio<br>a la tienda</h2><p>Para BurbuDibu mostré cómo el calor convierte un dibujo en relieve. Diseñé la tienda en Whop para que las familias pudieran ver el kit, entender cómo usarlo y comparar precios.</p><div class="actions"><a class="button" href="https://burbudibu.store/" target="_blank" rel="noopener">Visitar tienda ↗</a><button class="under" data-play="1">▶ Ver anuncio</button></div></div>
+<div class="shop"><button data-image="store1440.jpg"><img src="img/store1440.jpg" alt="Ampliar tienda BurbuDibu en escritorio" loading="lazy"></button><button data-image="store412.jpg"><img src="img/store412.jpg" alt="Ampliar vista de la tienda en móvil" loading="lazy"></button></div></div>
+<div class="proof"><div><h3>Imágenes para vender</h3><p>Diseñé la ficha para resolver tres preguntas antes de comprar.</p></div>
+<button data-image="kit.webp"><img src="img/kit.webp" loading="lazy" alt="Contenido del kit">¿Qué incluye? <span>↗</span></button>
+<button data-image="guia.webp"><img src="img/guia.webp" loading="lazy" alt="Pasos para usar los marcadores">¿Cómo se usa? <span>↗</span></button>
+<button data-image="textura.webp"><img src="img/textura.webp" loading="lazy" alt="Detalle del relieve">¿Cómo queda? <span>↗</span></button></div>
+</section>
+<section class="pad" id="proceso">
+<div class="bench"><div class="intro"><h2>Del plano<br>al movimiento</h2>
+<p>Para TibiFrio presenté un portavasos térmico como regalo. Preparé una imagen por plano para mantener el color, la forma y la posición de los controles al animarlo.</p>
+<div id="chapters" role="group" aria-label="Seleccionar plano"></div>
+<button class="button" data-play="6">▶ Ver TibiFrio <b>00:15</b></button></div>
+<div class="editor"><div class="frames"><figure><figcaption>Imagen base</figcaption><button id="still" aria-label="Ampliar imagen base"><img id="base" loading="lazy" src="img/base0.webp" alt="Regalo con lazo en una terraza"></button></figure><figure><figcaption>Video final</figcaption><video id="cut" muted playsinline preload="none" data-src="img/portavasos.mp4" poster="img/inicio.jpg"></video></figure></div>
+<div class="seek"><button id="go" aria-label="Reproducir comparación">▶</button><input id="range" type="range" min="0" max="15" value="0" step=".03" aria-label="Recorrer video"><small id="stamp">00:00.00</small></div>
+</div></div>
+</section>
+<section id="perfil" class="pad"><div class="bio"><img src="img/armando-traje.jpg" loading="lazy" alt="Armando Herrera en Quito"><div><h2>Armando <span>Herrera</span></h2>
+<p>Trabajo en publicidad para e-commerce desde Quito. Con mi flujo de trabajo en Claude adapto la producción al volumen de videos de cada campaña.</p>
+<a class="under" href="CV-Armando-Herrera.pdf" download>Descargar CV ↓</a></div></div>
+<div class="process"><article><h3>Investigación</h3><p>Busco tendencias y ganchos en la Biblioteca de anuncios de Meta y en Instagram.</p><div data-tools="claude chatgpt gemini"></div></article>
+<article><h3>Dirección visual</h3><p>Busco referencias en Pinterest y preparo imágenes del producto en uso antes de animarlo.</p><div data-tools="nano flow photoshop"></div></article>
+<article><h3>Generación</h3><p>Pruebo encuadres y movimientos. Descarto tomas con manos deformadas o cambios en el producto.</p><div data-tools="seed wan happy"></div></article>
+<article><h3>Montaje</h3><p>Edito con VS Code y Claude: ritmo, voz y subtítulos. Reviso que la interfaz de cada plataforma deje visible el producto.</p><div data-tools="code claude" data-names="VS Code,Claude"></div></article></div></section>
+</main>
+<footer class="pad" id="contacto"><h2>Hagamos equipo</h2><div class="actions"><a class="button" href="https://wa.me/593995708504" target="_blank" rel="noopener">WhatsApp ↗</a><a class="under" href="mailto:santiago.herrera19@outlook.com">santiago.herrera19@outlook.com ↗</a><a class="under" download href="CV-Armando-Herrera.pdf">CV ↓</a><a class="under" href="#inicio">Inicio ↑</a></div></footer>
+<dialog id="cinema" aria-labelledby="title"><div class="bar"><strong id="title"></strong><button class="close" autofocus aria-label="Cerrar">×</button></div><div class="film"><video playsinline controls preload="none"></video></div>
+<a id="original" target="_blank" rel="noopener">Ver publicación ↗</a></dialog>
+<dialog id="zoom" aria-label="Vista ampliada"><button class="close" autofocus aria-label="Cerrar">×</button><img alt=""></dialog></body></html>
 
-        <div class="deck">
-          <div class="deck-label">
-            <span class="record-dot" aria-hidden="true"></span>
-            <span id="monitor-status" aria-hidden="true">STBY</span>
-            <span id="monitor-time" aria-hidden="true">00:00.00</span>
-          </div>
-          <button class="screen" type="button" aria-label="Reproducir Aurelle Brush">
-            <span class="screen-media">
-              <video muted playsinline loop preload="none" poster="img/cepillo.jpg" aria-hidden="true"></video>
-            </span>
-            <span class="watch"><span aria-hidden="true">▶</span> Ver anuncio</span>
-          </button>
-          <div class="deck-info">
-            <div class="deck-title" aria-live="polite">
-              <strong id="brand">Aurelle Brush</strong>
-              <small id="data">UGC con IA</small>
-            </div>
-            <div class="arrows">
-              <button id="prev" type="button" aria-label="Anuncio anterior">←</button>
-              <button id="next" type="button" aria-label="Anuncio siguiente">→</button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="transport">
-        <button id="motion" type="button" aria-label="Pausar movimiento" title="Pausar movimiento"><span aria-hidden="true">Ⅱ</span></button>
-        <div class="tracks" role="group" aria-label="Seleccionar anuncio"></div>
-      </div>
-    </section>
-
-    <section class="block projects" id="trabajo" aria-labelledby="projects-title">
-      <div class="heading">
-        <div class="reveal-mask" data-reveal><h2 id="projects-title" class="reveal-title">Anuncios<span>.</span></h2></div>
-        <div class="filters" role="group" aria-label="Filtrar anuncios">
-          <button type="button" data-filter="all" aria-pressed="true">Todo</button>
-          <button type="button" data-filter="ai" aria-pressed="false">Con IA</button>
-          <button type="button" data-filter="live" aria-pressed="false">Rodaje</button>
-        </div>
-      </div>
-      <div id="gallery"></div>
-    </section>
-
-    <section class="block store" id="tienda" aria-labelledby="store-title">
-      <div class="store-copy">
-        <p class="label">Diseño web · Whop</p>
-        <h4 id="store-title">La tienda de BurbuDibu</h4>
-        <p>Diseñé la tienda para comparar los kits después de ver el anuncio.</p>
-        <a class="cta cta-dark" href="https://burbudibu.store/" target="_blank" rel="noopener">Ver tienda ↗</a>
-      </div>
-      <div class="shop">
-        <img src="img/store1440.jpg" width="2016" height="1400" alt="Tienda BurbuDibu en escritorio" loading="lazy">
-        <img src="img/store412.jpg" width="577" height="1246" alt="Tienda BurbuDibu en móvil" loading="lazy">
-      </div>
-    </section>
-
-    <section class="block process chapter" id="proceso" aria-labelledby="process-title">
-      <div class="bench">
-        <div class="bench-copy" data-reveal>
-          <p class="chapter-number" aria-hidden="true">05</p>
-          <p class="label">Producto con IA</p>
-          <div class="reveal-mask"><h2 id="process-title" class="reveal-title">TibiFrio<span>.</span></h2></div>
-          <p>De un regalo envuelto a una demostración del portavasos.</p>
-          <p class="note" id="compare-note" aria-live="polite">Preparé el regalo, el lazo y las manos en primer plano.</p>
-          <button id="full" class="cta cta-red" type="button">Ver video completo <span aria-hidden="true">▶</span></button>
-        </div>
-
-        <div class="edit">
-          <div class="compare-frames">
-            <figure>
-              <figcaption>Imagen base</figcaption>
-              <img src="img/tibifrio-base.webp" alt="Regalo de TibiFrio con lazo tricolor sobre una mesa" loading="lazy">
-            </figure>
-            <figure>
-              <figcaption>Video final</figcaption>
-              <video playsinline muted preload="none" data-src="img/portavasos.mp4" poster="img/portavasos.webp" aria-label="Fotograma del anuncio de TibiFrio"></video>
-            </figure>
-          </div>
-          <label class="scrub-label" for="seek">Recorrer el video <span id="stamp" aria-hidden="true">00:00.00</span></label>
-          <input id="seek" type="range" min="0" max="15" step=".01" value="0" aria-describedby="compare-note">
-          <div class="steps" role="group" aria-label="Saltar a un plano">
-            <button type="button" data-time="0" aria-pressed="true">Imagen base</button>
-            <button type="button" data-time="3.8" aria-pressed="false">Gancho</button>
-            <button type="button" data-time="10.4" aria-pressed="false">Demostración</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="block workflow" id="perfil" aria-labelledby="flow-title">
-      <div class="flow-heading" data-reveal>
-        <div class="reveal-mask"><h2 id="flow-title" class="reveal-title">Mi flujo<span>.</span></h2></div>
-        <a class="text-link" href="CV-Armando-Herrera.pdf" download>Descargar mi CV ↓</a>
-      </div>
-      <ol class="flow-list">
-        <li>
-          <h3>Investigación</h3>
-          <p>Busco referencias y pruebo ganchos.</p>
-          <ul class="tool-list">
-            <li><img src="icons/claude.png" alt="" loading="lazy">Claude Duet</li>
-            <li><img src="icons/chatgpt.png" alt="" loading="lazy">Dot de ChatGPT</li>
-          </ul>
-        </li>
-        <li>
-          <h3>Imagen base</h3>
-          <p>Fijo el encuadre y la apariencia del producto.</p>
-          <ul class="tool-list">
-            <li><img src="icons/chatgpt.png" alt="" loading="lazy">ChatGPT Images</li>
-            <li><img src="icons/nano.png" alt="" loading="lazy">Nano Banana 3</li>
-          </ul>
-        </li>
-        <li>
-          <h3>Video</h3>
-          <p>Genero tomas y elijo las que mejor muestran el uso.</p>
-          <ul class="tool-list">
-            <li><img src="icons/seed.png" alt="" loading="lazy">Seedance</li>
-            <li><img src="icons/wan.png" alt="" loading="lazy">Wan 3.0</li>
-            <li><img src="icons/happy.png" alt="" loading="lazy">HappyWan</li>
-          </ul>
-        </li>
-        <li>
-          <h3>Revisión de errores</h3>
-          <p>Reviso manos, fondos, continuidad y fidelidad del producto.</p>
-        </li>
-        <li>
-          <h3>Edición</h3>
-          <p>Edito con Visual Studio Code y Claude: cortes, audio y subtítulos antes de exportar.</p>
-          <ul class="tool-list">
-            <li><img src="icons/code.png" alt="" loading="lazy">VS Code</li>
-            <li><img src="icons/claude.png" alt="" loading="lazy">Claude</li>
-          </ul>
-        </li>
-      </ol>
-      <p class="capacity" aria-label="Capacidad de producción">Hago el volumen que se necesite: mi flujo de trabajo me lo permite.</p>
-    </section>
-  </main>
-
-  <footer class="block footer" id="contacto">
-    <div class="reveal-mask" data-reveal><h2 class="reveal-title">Hablemos de<br>tu producto.</h2></div>
-    <div class="footer-links">
-      <a class="cta cta-dark" href="https://wa.me/593995708504" target="_blank" rel="noopener">Escríbeme por WhatsApp ↗</a>
-      <a class="text-link" href="mailto:santiago.herrera19@outlook.com">santiago.herrera19@outlook.com</a>
-      <a class="text-link" href="CV-Armando-Herrera.pdf" download>Descargar CV ↓</a>
-      <a class="back-top" href="#inicio">Inicio ↑</a>
-    </div>
-  </footer>
-
-  <dialog aria-labelledby="movie">
-    <div class="player">
-      <div class="bar">
-        <strong id="movie">Anuncio</strong>
-        <button id="close" type="button" aria-label="Cerrar video" autofocus>×</button>
-      </div>
-      <div class="film">
-        <video controls playsinline preload="none"></video>
-      </div>
-      <a id="original" class="text-link" target="_blank" rel="noopener">Ver publicación ↗</a>
-    </div>
-  </dialog>
-</body>
-</html>
